@@ -1,0 +1,16 @@
+.venv/
+.venv-sim/
+__pycache__/
+build/
+sdkconfig.old
+managed_components/
+data/coco/
+data/modelA_images/
+data/uci_har/
+data/*.npz
+generated/
+sim/scale-sim-v3/
+sim/out/
+person_detection/main/test_images.h
+modelB_har*/main/*_data.h
+.vscode/

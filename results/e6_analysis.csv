@@ -1,0 +1,5 @@
+pes,model,generic_shape,generic_dataflow,generic_cycles,specialized_shape,specialized_dataflow,specialized_cycles,generic_slowdown,specialization_gain_pct,generic_mean_slowdown,generic_worst_slowdown
+64,A,8x8,os,184376,8x8,os,184376,1.0,0.0,1.025594,1.051188
+64,B,8x8,os,20618,4x16,os,19614,1.051188,4.8695,1.025594,1.051188
+256,A,16x16,os,79632,16x16,ws,79458,1.00219,0.2185,1.001095,1.00219
+256,B,16x16,os,5866,16x16,os,5866,1.0,0.0,1.001095,1.00219

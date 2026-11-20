@@ -1,0 +1,6 @@
+congelado_em=2026-11-19 01:29:12
+scalesim_hash=f79d7bc39a80a21fc35bc667967b76a15b311f49
+bandwidth=10
+protocolo_sha256=77c11b212880a945
+modelA_csv_sha256=041351050a4913c4
+modelB_csv_sha256=4636dc154af6b53b

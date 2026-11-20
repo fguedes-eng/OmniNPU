@@ -1,0 +1,22 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+
+# Builds do ESP-IDF
+build/
+sdkconfig.old
+managed_components/
+
+# Dataset pesado e imagens (licenças do Flickr; versionar só o manifesto)
+data/coco/
+data/modelA_images/
+
+# Arquivos gerados a partir das imagens (reproduzíveis pelos scripts)
+generated/
+person_detection/main/test_images.h
+
+# Editor / sistema
+.vscode/
+.DS_Store
+Thumbs.db

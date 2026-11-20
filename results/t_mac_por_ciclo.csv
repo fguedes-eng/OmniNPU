@@ -1,0 +1,11 @@
+modelo,plataforma,mac_por_ciclo
+A,ESP32-S3 nn_opt (medido),0.6013374464853385
+A,ESP32-S3 nn_ansi (medido),0.06823680505665708
+A,ESP32-S3 ref (medido),0.00894351071298913
+A,"array 64 PEs, melhor (simulado)",38.82223282856771
+A,"array 256 PEs, melhor (simulado)",90.08391854816381
+B,ESP32-S3 nn_opt (medido),0.8939984944912065
+B,ESP32-S3 nn_ansi (medido),0.08931000772506956
+B,ESP32-S3 ref (medido),0.009155037162555169
+B,"array 64 PEs, melhor (simulado)",53.28438870194759
+B,"array 256 PEs, melhor (simulado)",178.1657006478009

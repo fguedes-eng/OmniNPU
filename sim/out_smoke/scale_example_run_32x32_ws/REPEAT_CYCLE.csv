@@ -1,0 +1,5 @@
+layer_num,ifmap_sram_repeat,filter_sram_repeat,ofmap_sram_repeat,ifmap_dram_repeat,filter_dram_repeat,ofmap_dram_repeatn,
+0,3565,768,3565,606,727,2878,
+1,14382,7936,14382,1489,7561,13632,
+2,8032,9523,8032,1411,9052,7692,
+3,49,298,49,43,299,0,

@@ -1,0 +1,13 @@
+\begin{tabular}{llrrrr}
+\toprule
+Modelo & Kernel & Latência (ms) & Desvio (ms) & Arena usada (B) & Modelo (KB) \\
+\midrule
+A (INT8) & nn\_opt & 49,597 & 0,0040 & 120.992 & 293,5 \\
+A (INT8) & nn\_ansi & 437,074 & 0,0006 & 82.304 & 293,5 \\
+A (INT8) & ref & 3334,768 & 0,0028 & 82.304 & 293,5 \\
+B (INT8) & nn\_opt & 4,871 & 0,0003 & 19.552 & 35,2 \\
+B (INT8) & nn\_ansi & 48,759 & 0,0009 & 11.216 & 35,2 \\
+B (INT8) & ref & 475,658 & 0,0001 & 11.216 & 35,2 \\
+B (FP32) & fp32 & 113,098 & 0,0001 & 34.924 & 100,4 \\
+\bottomrule
+\end{tabular}
